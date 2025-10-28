@@ -1,3 +1,3 @@
-Welcome to MOSIP wiki!
+Welcome to MOSIP Wiki!
 
-Stay tuned for updates...
+Stay tuned for updates.
