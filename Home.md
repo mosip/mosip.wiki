@@ -1,0 +1,3 @@
+Welcome to MOSIP wiki!
+
+Stay tuned for updates...
