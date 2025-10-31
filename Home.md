@@ -1,4 +1,4 @@
-# Build With MOSIP — Join the Open Digital Identity Community
+# Build With MOSIP — Join the Community
 
 [MOSIP](https://www.mosip.io/) is an open-source digital identity platform built collaboratively with a global community.  
 Developers, designers, testers, researchers, students, startups, and gov-tech innovators are welcome to contribute and co-create secure, inclusive digital identity systems for the world.
