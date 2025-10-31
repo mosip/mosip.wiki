@@ -63,7 +63,7 @@ Fill out the [form here](https://docs.google.com/forms/d/145ly-E1cu-UGJd44PFDURM
 ## 💬 Stay Connected
 
 - **[Community Forum](https://community.mosip.io/)** — Ask questions, get help. 
-- **Weekly Open Calls** — Every Thursday, 2–3 PM IST | [Click here to join](https://meet.google.com/pwq-mdwb-gqo) 
+- **Weekly Open Community Calls** — Every Thursday, 2–3 PM IST | [Click here to join](https://meet.google.com/pwq-mdwb-gqo) 
 - **[GitHub](https://github.com/orgs/mosip/projects)** — Follow issues & repos, comment to express interest & contribute.
 
 ---
