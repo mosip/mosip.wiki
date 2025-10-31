@@ -41,7 +41,7 @@ Go through our [Docs](https://docs.mosip.io/1.2.0/) and [GitHub](https://github.
 Choose what excites you — coding, design, documentation, testing, or community engagement.
 
 4️⃣ **Select a Feature / Issue**  
-Select a feature you would like to contribute to, either from our [Projects' Board on GitHub](https://github.com/orgs/mosip/projects?query=is%3Aopen), OR any existing feature list from our [Roadmap](https://docs.mosip.io/1.2.0/roadmap-and-releases/roadmap)or feel free to suggest a new one via GitHub [Issues](https://github.com/orgs/mosip/projects/8).
+Select a feature you would like to contribute to, either from our [Projects' Board on GitHub](https://github.com/orgs/mosip/projects?query=is%3Aopen), OR any existing feature list from our [Roadmap](https://docs.mosip.io/1.2.0/roadmap-and-releases/roadmap) or feel free to suggest a new one via GitHub [Issues](https://github.com/orgs/mosip/projects/8).
 
 5️⃣ **Review Contribution Guidelines**  
 Familiarize yourself with our[ Code Contribution Guide](https://github.com/mosip/mosip/wiki/Code-Contribution-Guide) to understand our standards and expectations.
@@ -53,7 +53,7 @@ Follow MOSIP's [Branching Strategy](https://github.com/mosip/mosip/wiki/Branchin
 Fork repo → implement changes → submit PR using the provided [PR Template](https://github.com/mosip/mosip/wiki/PR-Template).
 
 8️⃣ **Collaborate & Refine**  
-Respond to reviewer feedback, iterate, and ensure alignment with the[ Go-NoGo checklist](https://github.com/mosip/mosip/wiki/Go-No%E2%80%90Go-Checklist).
+Respond to reviewer feedback, iterate, and ensure alignment with the[ Go/No-Go checklist](https://github.com/mosip/mosip/wiki/Go-No%E2%80%90Go-Checklist).
 
 9️⃣ **Celebrate 🎉**  
 Once approved & merged — You are officially a MOSIP contributor! Track your credits and performance with other contributors on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Contributor's-Leaderboard).
