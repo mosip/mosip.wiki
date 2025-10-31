@@ -51,7 +51,7 @@ Create an impact, gain visibility, and take a lead in the MOSIP community.
 ## ✅ Ready to Contribute?
 
 👉 **Start Contributing**  
-Review our **[Contribution Guide here](https://github.com/mosip/mosip/wiki/MOSIP-Community-Contribution-%E2%80%90-Getting-Started-Guide)** and jump right into your first issue!
+Review our **[Getting Started Guide here](https://github.com/mosip/mosip/wiki/MOSIP-Community-Contribution-%E2%80%90-Getting-Started-Guide)** and jump right into your first issue!
 
 👉 **Not Sure Where to Begin?**  
 No worries! We are here to help.  
