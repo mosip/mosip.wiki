@@ -30,7 +30,7 @@ Whether you are a coder, designer, documenter, tester, or research enthusiast â€
 **[MOSIP Community Sprints](https://github.com/mosip/mosip/wiki/MOSIP-Community-Sprints)** | Anyone in the Community | Short-term, focused contribution sprints |
 **[MOSIP Decode](https://docs.mosip.io/initiatives/mosip-initiatives/mosip-decode)** | Students & Individual Contributors | Student hackathon solving real identity challenges |
 **[MOSIP Create](https://docs.mosip.io/initiatives/mosip-initiatives/mosip-create)** | Startups & Solution Builders | Co-creation program to develop integrations & innovations |
-**[MOSIP Connect](https://docs.mosip.io/initiatives/mosip-initiatives/mosip-connect)** | Global GovTech Ecosystem | Annual global conference for governments and partners |
+**[MOSIP Connect](https://docs.mosip.io/initiatives/mosip-initiatives/mosip-connect)** | Global Identity Ecosystem | Annual global conference for country delegates, technology developers, policymakers, and civil society representatives from around the world |
 
 
 ---
