@@ -64,7 +64,7 @@ Fill out the [form here](https://docs.google.com/forms/d/145ly-E1cu-UGJd44PFDURM
 
 - **[Community Forum](https://community.mosip.io/)** — Ask questions, get help. 
 - **Weekly Open Community Contributor Calls** — For guidance & mentorship > Every Thursday, 2–3 PM IST | [Click to join](https://meet.google.com/pwq-mdwb-gqo) 
-- **[GitHub](https://github.com/orgs/mosip/projects)** — Follow issues & repos, comment to express interest & contribute.
+- **[GitHub](https://github.com/orgs/mosip/projects?query=is%3Aopen)** — Follow issues & repos, comment to express interest & contribute.
 
 ---
 
