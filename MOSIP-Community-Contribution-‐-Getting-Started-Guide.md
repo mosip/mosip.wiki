@@ -1,8 +1,7 @@
-# Get Started With Contributing to MOSIP
-
 ## 👋 Welcome MOSIP Community Members
 
-We’re excited to have you here.  
+We are excited to have you here!
+
 This guide walks you through how to start contributing and make real impact.
 
 ---
@@ -59,7 +58,7 @@ Respond to reviewer feedback, iterate, and ensure alignment with the[ Go-NoGo ch
 9️⃣ **Celebrate 🎉**  
 Once approved & merged — You are officially a MOSIP contributor! Track your credits and performance with other contributors on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Contributor's-Leaderboard).
 
-🔟 **Join Community Programs**  
+🌍 **Join Community Programs**  
 Engage further through our other [Community Initiatives](https://docs.mosip.io/initiatives/) - Hackathons, Create, Decode, open sprints & working groups.
 
 💬 **Need help?**  
@@ -83,7 +82,7 @@ Here’s a quick snapshot of how you can grow within the MOSIP community and the
 
 Submit your interest to receive onboarding guidance and suggested tasks:
 
-👉 Head to our [GitHub Projects](https://github.com/orgs/mosip/projects?query=is%3Aopen), choose your project & an open Issue that interests you, comment to express interest and we will reach out to you!
+👉 **Head to our [GitHub Projects](https://github.com/orgs/mosip/projects?query=is%3Aopen)**, choose your project & an open Issue that interests you, comment to express interest and we will reach out to you!
 
 👉 **Not Sure Where to Begin?**  
 No worries! We are here to help.  
@@ -95,7 +94,7 @@ Fill out the [form here](https://docs.google.com/forms/d/145ly-E1cu-UGJd44PFDURM
 We are here to help you every step of the way. Here’s how you can stay connected and get support:
 
 - **[Community Forum](https://community.mosip.io/)** — Ask questions, get help. 
-- **Weekly Open Community Calls** — Every Thursday, 2–3 PM IST | [Click here to join](https://meet.google.com/pwq-mdwb-gqo) 
+- **Weekly Open Community Contributor Calls** — For guidance & mentorship > Every Thursday, 2–3 PM IST | [Click here to join](https://meet.google.com/pwq-mdwb-gqo) 
 - **[GitHub](https://github.com/orgs/mosip/projects)** — Follow issues & repos, comment to express interest & contribute.
 
 ---
@@ -121,5 +120,5 @@ You retain your IP while granting MOSIP permission to use your contributions und
 
 ---
 
-### 💪 Let’s Build an Open, Inclusive Digital Identity Ecosystem — Together!
-We can’t wait to see your first contribution 🚀
+### Let’s Build an Open, Inclusive Digital Identity Ecosystem — Together!
+We can’t wait to see your first contribution.
