@@ -2,6 +2,8 @@ This section defines the required structure, documentation, and quality expectat
 
 The purpose is to ensure consistency, traceability, and clarity across all code changes, thereby maintaining high-quality standards and smooth collaboration between contributors and reviewers.
 
+Head below to see the **suggested PR template** along with an **example** for reference.
+
 ---
 
 ## Summary
