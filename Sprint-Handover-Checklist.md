@@ -1,6 +1,6 @@
 We operate on a two-week sprint cycle with clearly defined deliverables for each iteration. Contributors are expected to demonstrate measurable progress in their respective areas of commitment during each sprint. A sprint shall be considered complete only upon successful completion and verification of all items specified in this checklist.
 
-## 📝1. Checklist for Code Contributors
+## 📝1. Checklist for Code Contributions
 
 | Task | Status | Date | Reference/Comments |
 | :--- | :--- | :--- | :--- |
@@ -29,7 +29,7 @@ We operate on a two-week sprint cycle with clearly defined deliverables for each
 | Have any **breaking changes** been communicated to the mentor to ensure dependent modules are updated accordingly? | | | <Task link> |
 
 
-## 📝 2. Checklist for Test Automation Contributors
+## 📝 2. Checklist for Test Automation Contributions
 
 | Task | Status | Date | Reference/Comments |
 | :--- | :--- | :--- | :--- |
@@ -43,7 +43,7 @@ We operate on a two-week sprint cycle with clearly defined deliverables for each
 | **Update Test Automation Results**  | | | |
 
 
-## 📝 2.checklists for Manual Testing Contributions 
+## 📝 3.Checklists for Manual Testing Contributions
 
 | Task | Status | Date | Reference/Comments |
 | :--- | :--- | :--- | :--- |
