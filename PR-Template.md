@@ -1,6 +1,6 @@
 This section defines the required structure, documentation, and quality expectations for submitting **Pull Requests (PRs)** to any repository under the organization.  
 
-The purpose is to ensure **consistency, traceability, and clarity** across all code changes, thereby maintaining **high-quality standards** and smooth collaboration between contributors and reviewers.
+The purpose is to ensure consistency, traceability, and clarity across all code changes, thereby maintaining high-quality standards and smooth collaboration between contributors and reviewers.
 
 ---
 
@@ -29,13 +29,6 @@ Describe how this change was tested. Include:
 - Unit or integration tests performed  
 - Manual test results or screenshots (if applicable)  
 
-## Checklist
-Ensure the following items are completed before submitting the PR:
-- Code follows MOSIP’s coding and branching standards  
-- Relevant tests have been added or updated  
-- Documentation is updated (if applicable)  
-- The PR has been reviewed and approved by the module owner or maintainer  
-
 ---
 
 ## Example
@@ -59,5 +52,12 @@ Bug Fix
 - Verified retries with simulated network failures.  
 - All existing test cases passed successfully in CI.  
 
+---
 
+## Checklist
+Ensure the following items are completed before submitting the PR:
+- Code follows MOSIP’s coding and branching standards  
+- Relevant tests have been added or updated  
+- Documentation is updated (if applicable)  
+- The PR has been reviewed and approved by the module owner or maintainer  
 
