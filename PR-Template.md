@@ -1,4 +1,4 @@
-This section defines the required structure, documentation, and quality expectations for submitting **Pull Requests (PRs)** to any repository under the organization.  
+This section defines the required documentation structure for submitting **Pull Requests (PRs)** to any repository under the organization.  
 
 The purpose is to ensure consistency, traceability, and clarity across all code changes, thereby maintaining high-quality standards and smooth collaboration between contributors and reviewers.
 
