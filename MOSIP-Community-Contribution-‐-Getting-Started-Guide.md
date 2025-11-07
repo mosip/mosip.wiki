@@ -53,7 +53,7 @@ Follow MOSIP's [Branching Strategy](https://github.com/mosip/mosip/wiki/Branchin
 Fork repo → implement changes → submit PR using the provided [PR Template](https://github.com/mosip/mosip/wiki/PR-Template).
 
 8️⃣ **Collaborate & Refine**  
-Respond to reviewer feedback, iterate, and ensure alignment with the[ Go/No-Go checklist](https://github.com/mosip/mosip/wiki/Go-No%E2%80%90Go-Checklist).
+Respond to reviewer feedback, iterate, and ensure alignment with the [Checklists for Community Contributors](https://github.com/mosip/mosip/wiki/Checklists-for-Community-Contributors).
 
 9️⃣ **Celebrate 🎉**  
 Once approved & merged — You are officially a MOSIP contributor! Track your credits and performance with other contributors on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Contributor's-Leaderboard).
