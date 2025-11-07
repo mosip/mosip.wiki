@@ -36,7 +36,7 @@ We operate on a two-week sprint cycle with clearly defined deliverables for each
 | Has the **module or feature design** been reviewed and approved by the **mentor**?  | | | |
 | At sprint handover to QA, do **automated tests** for the relevant track or affected modules show **zero failures** when run from the **mosipdev2 image** in the staging environment?  | | | |
 | Have all **test failures**, if any, been logged as bugs and **resolved** before the next sprint handover?  | | | |
-| Have all **open-source libraries, code, files, or APIs** used been reviewed for **license compliance**?  [cite_start]| https://mosip.atlassian.net/wiki/spaces/ENGG/pages/1527250945  | | | |
+| Have all **open-source libraries, code, files, or APIs** used been reviewed for **license compliance**?  [cite_start] https://mosip.atlassian.net/wiki/spaces/ENGG/pages/1527250945  | | | |
 | Have all **Dependabot pull requests** for version or security updates been reviewed?  | | | |
 | Have the necessary updates been merged, and tasks created for pending updates in the upcoming sprint?  | | | |
 | Dependabot may create pull requests for version and security updates. [cite_start]Please plan to review, merge, and create tasks for these in the upcoming sprint  | | | |
