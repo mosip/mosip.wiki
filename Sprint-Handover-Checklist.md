@@ -22,7 +22,7 @@ We operate on a two-week sprint cycle with clearly defined deliverables for each
 | If table structures or database schemas were modified, has the **data archival process** been reviewed and updated accordingly? | | | |
 | Have any newly added properties been reviewed and approved by the mentor? | | | |
 | If deployment scripts were modified, has the **DevSecOps team** been notified, and the updated scripts reviewed before the sprint handover? | | | |
-| Has **Annexure-2 (Sonar Scan Images)** been updated? | | | |
+| Has Sonar Scan reports been updated? | | | |
 | If the following conditions are observed: "Code coverage < 80%", "Reliability, Security, or Maintainability rating > 1, or" "Code duplication > 3%", then has a corresponding **bug** been created and planned for the next sprint? | | | |
 | If any **open-source libraries, files, or APIs** are used, has license compatibility been verified as per the MOSIP License Compliance Guidelines? | | | <DSD here> |
 | When moving code to the release branch, has the **Helm chart version** been updated to remain synchronized with code changes (as detailed in Confluence)? | | | <Bug Link> |
