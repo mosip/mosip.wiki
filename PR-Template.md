@@ -1,1 +1,63 @@
-Coming up soon!
+This section defines the required structure, documentation, and quality expectations for submitting **Pull Requests (PRs)** to any repository under the organization.  
+
+The purpose is to ensure **consistency, traceability, and clarity** across all code changes, thereby maintaining **high-quality standards** and smooth collaboration between contributors and reviewers.
+
+---
+
+## Summary
+Provide a brief description of the purpose of this PR and the issue it addresses.
+
+
+## Issue Reference
+Mention the related issue ID or JIRA reference.  
+Example: Fixes: MOSIP-42357
+
+
+## Type of Change
+Mention one or more of the following options as applicable:
+- Feature  
+- Bug Fix  
+- Refactor  
+- Documentation Update  
+
+
+## Description of Changes
+Provide a concise summary of the code or configuration changes introduced in this PR.
+
+## Testing Details
+Describe how this change was tested. Include:
+- Unit or integration tests performed  
+- Manual test results or screenshots (if applicable)  
+
+## Checklist
+Ensure the following items are completed before submitting the PR:
+- Code follows MOSIP’s coding and branching standards  
+- Relevant tests have been added or updated  
+- Documentation is updated (if applicable)  
+- The PR has been reviewed and approved by the module owner or maintainer  
+
+---
+
+## Example
+
+### Summary
+Added retry logic to handle network timeouts during credential issuance.
+
+### Issue Reference 
+Fixes: MOSIP-42781
+
+
+### Type of Change
+Bug Fix
+
+### Description of Changes
+- Introduced a retry mechanism in the credential issuance service.  
+- Added configuration parameters for retry count and delay.  
+- Updated corresponding unit tests to cover new logic.  
+
+### Testing Details
+- Verified retries with simulated network failures.  
+- All existing test cases passed successfully in CI.  
+
+
+
