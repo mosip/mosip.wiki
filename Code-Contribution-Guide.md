@@ -1,5 +1,3 @@
-# Contributing to MOSIP Open Source Projects
-
 ## About
 This document outlines the **best practices for contributing** to MOSIP open source projects — including how to report bugs, submit code (pull requests), and participate in discussions.  
 
