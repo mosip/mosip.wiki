@@ -41,11 +41,12 @@ Create an impact, gain visibility, and take a lead in the MOSIP community.
 
 | Level | Requirement | Who You Become | Why It Matters |
 |----|---|---|---|
-🔍 **Code Explorer**| 5+ PRs merged | New Contributor | Break the ice, get recognized on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Leaderboard), receive bounties, collaborate for internships, engage with our experts, build open-source confidence |
-💡 **Rising Contributor** | 15+ PRs merged | Core Contributor | Above ++ Shape features, join exclusive Working Groups, influence MOSIP's roadmap |
-🏗️ **Community Builder** | 30+ PRs in a release | Lead Contributor | Above ++ Lead contributions, access MOSIP Tech Committee meetings |
-🌟 **Top Champion** | 50+ PRs merged | Trusted Contributor | Above ++ Eligible for long term collaboration, speaking opportunities at MOSIP events|
+🔍 **Code Explorer**| 10+ PRs merged* | New Contributor | Break the ice, get recognized on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Leaderboard), receive bounties, collaborate for internships, engage with our experts, build open-source confidence |
+💡 **Rising Contributor** | 20+ PRs merged* | Core Contributor | Above ++ Shape features, join exclusive Working Groups, influence MOSIP's roadmap |
+🏗️ **Community Builder** | 35+ PRs in a release* | Lead Contributor | Above ++ Lead contributions, access MOSIP Tech Committee meetings |
+🌟 **Top Champion** | 60+ PRs merged* | Trusted Contributor | Above ++ Eligible for long term collaboration, speaking opportunities at MOSIP events|
 
+> Note: * - Subject to complexity of the contribution. 
 ---
 
 ## ✅ Ready to Contribute?
