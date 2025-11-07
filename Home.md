@@ -46,7 +46,7 @@ Create an impact, gain visibility, and take a lead in the MOSIP community.
 🏗️ **Community Builder** | 35+ PRs in a release* | Lead Contributor | Above ++ Lead contributions, access MOSIP Tech Committee meetings |
 🌟 **Top Champion** | 60+ PRs merged* | Trusted Contributor | Above ++ Eligible for long term collaboration, speaking opportunities at MOSIP events|
 
-> Note: * - Subject to complexity of the contribution. 
+> Note: *Subject to complexity of the contribution. 
 ---
 
 ## ✅ Ready to Contribute?
