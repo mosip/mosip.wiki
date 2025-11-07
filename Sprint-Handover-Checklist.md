@@ -1,6 +1,6 @@
 We operate on a two-week sprint cycle with clearly defined deliverables for each iteration. Contributors are expected to demonstrate measurable progress in their respective areas of commitment during each sprint. A sprint shall be considered complete only upon successful completion and verification of all items specified in this checklist.
 
-## 📝 Sprint Handover Checklist
+## 📝1. Checklist for Code Contributors
 
 | Task | Status | Date | Reference/Comments |
 | :--- | :--- | :--- | :--- |
