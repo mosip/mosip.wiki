@@ -1,6 +1,5 @@
-# Community Checklists
 
-## 🧑‍💻 Checklist for Contributor
+## 🧑‍💻 1.  Checklist for Contributor
 
 | Task | Status | Date | Reference/Comments |
 | :--- | :--- | :--- | :--- |
@@ -24,7 +23,7 @@
 
 ---
 
-## 🧠 Checklist for Mentor
+## 🧠 2. Checklist for Mentor
 
 | Task | Status | Date | Reference/Comments |
 | :--- | :--- | :--- | :--- |
