@@ -116,7 +116,7 @@ Please follow MOSIP’s [Code of Conduct](https://docs.mosip.io/1.2.0/community)
 ## 🔖 Licensing & IP
 
 All contributions to MOSIP fall under its [Open source license](https://github.com/mosip/commons/blob/master/LICENSE). 
-You retain your IP while granting MOSIP permission to use your contributions under the project’s terms. Refer [here](https://docs.mosip.io/1.2.0/readme/license) for more details.
+You retain your IP while granting MOSIP permission to use your contributions under the project’s terms. Refer [here](https://github.com/mosip/mosip/wiki/MOSIP-Open-Source-License-Compliance-Guide) for more details.
 
 ---
 
