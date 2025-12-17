@@ -7,7 +7,7 @@ MOSIP’s primary licenses across its repositories are the Mozilla Public Licens
 
 ---
 
-## Licensing in MOSIP Repositories
+## 🔖 Licensing in MOSIP Repositories
 
 MOSIP follows a structured licensing approach across repositories.
 
@@ -83,7 +83,7 @@ Each repository includes:
 
 ---
 
-## Dependency Integration Process in MOSIP
+## 🧩 Dependency Integration Process in MOSIP
 
 All MOSIP developers must follow the below steps when adding any third‑party dependency.
 
@@ -118,7 +118,7 @@ This project is licensed under MPL 2.0. It includes components licensed under ot
 
 ---
 
-## SBOM (Software Bill of Materials) and Compliance Review
+## 📘 SBOM (Software Bill of Materials) and Compliance Review
 
 MOSIP generates an SBOM for each release using tools such as CycloneDX.
 
@@ -140,7 +140,7 @@ Compliance Checks Include:
 
 ---
 
-## Contribution Compliance in MOSIP
+## ✅ Contribution Compliance in MOSIP
 
 MOSIP enforces several governance mechanisms across all GitHub repositories.
 
@@ -172,7 +172,7 @@ These logs track contributions from both individuals and organizations.
 
 ---
 
-## Best Practices for MOSIP Developers
+## 👉 Best Practices for MOSIP Developers
 
 1. Prefer permissive licenses when choosing third‑party libraries.
 
