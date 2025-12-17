@@ -1,11 +1,13 @@
 
-**1\. Introduction**
+## Introduction
 
 MOSIP is built on a strong foundation of open-source principles: transparency, modularity, reusability, and global collaboration. To maintain consistency and compliance across all repositories, MOSIP adopts licensing practices that allow safe integration of external dependencies while staying true to its core licensing model.
 
 MOSIP’s primary licenses across its repositories are the Mozilla Public License 2.0 (MPL 2.0) and the MIT License. These licenses support modularity, file‑level copyleft (in the case of MPL), and broad reuse (in the case of MIT). Their flexibility allows MOSIP to integrate permissive and certain weak‑copyleft components while maintaining a clear and consistent compliance framework.
 
-**2\. Licensing in MOSIP Repositories** 
+---
+
+## Licensing in MOSIP Repositories
 
 MOSIP follows a structured licensing approach across repositories.
 
@@ -79,7 +81,9 @@ Each repository includes:
 
 * /third-party-licenses/ folder for dependency licenses
 
-**3\. Dependency Integration Process in MOSIP**
+---
+
+## Dependency Integration Process in MOSIP
 
 All MOSIP developers must follow the below steps when adding any third‑party dependency.
 
@@ -112,7 +116,9 @@ Add clarity in LICENSE file:
 
 This project is licensed under MPL 2.0. It includes components licensed under other open-source licenses. See /licenses and NOTICE for details.
 
-**4\. SBOM (Software Bill of Materials) and Compliance Review**
+---
+
+## SBOM (Software Bill of Materials) and Compliance Review
 
 MOSIP generates an SBOM for each release using tools such as CycloneDX.
 
@@ -132,7 +138,9 @@ Compliance Checks Include:
 
 * Missing NOTICE requirements
 
-**5\. Contribution Compliance in MOSIP**
+---
+
+## Contribution Compliance in MOSIP
 
 MOSIP enforces several governance mechanisms across all GitHub repositories.
 
@@ -162,7 +170,9 @@ Maintained at:
 
 These logs track contributions from both individuals and organizations.
 
-**6\. Best Practices for MOSIP Developers**
+---
+
+## Best Practices for MOSIP Developers
 
 1. Prefer permissive licenses when choosing third‑party libraries.
 
@@ -173,3 +183,5 @@ These logs track contributions from both individuals and organizations.
 4. Ensure SBOM is regenerated after adding dependencies.
 
 5. Follow MOSIP’s repository structure and licensing templates.
+
+---
