@@ -66,18 +66,6 @@ For any assistance, reach out to us on the [MOSIP Community Forum](https://commu
 
 ---
 
-## 🧩 Contributor Levels & Benefits
-Here’s a quick snapshot of how you can grow within the MOSIP community and the opportunities that open up along the way.
-
-| Level | Requirement | Who You Become | Why It Matters |
-|----|---|---|---|
-🔍 **Code Explorer**| 5+ PRs merged | New Contributor | Break the ice, get recognized on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Leaderboard), receive bounties, build open-source confidence |
-💡 **Rising Contributor** | 15+ PRs merged | Core Contributor | Above ++ Shape features, join exclusive Working Groups, influence MOSIP's roadmap |
-🏗️ **Community Builder** | 30+ PRs in a release | Lead Contributor | Above ++ Lead contributions, access MOSIP Tech Committee meetings |
-🌟 **Top Champion** | 50+ PRs merged | Trusted Contributor | Above ++ Eligible for long term collaboration, speaking opportunities at MOSIP events|
-
----
-
 ## 📩 Express Interest to Get Started
 
 Submit your interest to receive onboarding guidance and suggested tasks:
@@ -87,22 +75,6 @@ Submit your interest to receive onboarding guidance and suggested tasks:
 👉 **Not Sure Where to Begin?**  
 No worries! We are here to help.  
 Fill out the [form here](https://docs.google.com/forms/d/145ly-E1cu-UGJd44PFDURMtBKtt9fsYoGFCbkK_1VZs/preview), and our team will reach out to guide you, share starter tasks, and support your onboarding.
-
----
-
-## 💬 Community Support Channels
-We are here to help you every step of the way. Here’s how you can stay connected and get support:
-
-- **[Community Forum](https://community.mosip.io/)** — Ask questions, get help. 
-- **Weekly Open Community Contributor Calls** — For guidance & mentorship > Every Thursday, 2–3 PM IST | [Click to join](https://meet.google.com/pwq-mdwb-gqo) 
-- **[GitHub](https://github.com/orgs/mosip/projects)** — Follow issues & repos, comment to express interest & contribute.
-
----
-
-## 💌 Feedback
-
-This guide evolves with you. 
-Share your suggestions via our [Community Forum](https://community.mosip.io/) or via the channels [here](https://docs.mosip.io/1.2.0/general/contact-us).
 
 ---
 
