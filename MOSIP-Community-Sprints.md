@@ -15,8 +15,8 @@ Building on the success of other open-source collaboration efforts, this initiat
 ## 3. Structure of the Initiative
 
 ### 3.1 Contribution Sprints
-- Each sprint runs for **1.5 to 2 months**
-- Contributors dedicate **~80 to 140 coding hours**
+- Each engagement runs for **1.5 to 2 months**, structured into **2-week sprints**.
+- Contributors are expected to dedicate approximately **80–140 coding hours** over the engagement period.
 - Projects are scoped to align with MOSIP’s roadmap and priorities
 
 ### 3.2 Expectations from Participants
@@ -28,7 +28,7 @@ Building on the success of other open-source collaboration efforts, this initiat
 ### 3.3 Expectations from MOSIP
 - Scope suitable sprint projects and assign mentors  
 - Conduct timely reviews of submissions, factoring in milestones
-- Offer contributor bounties **₹10,000 – ₹50,000 INR** based on complexity  
+- Offer contributor bounties based on project complexity and impact  
 
 ---
 
