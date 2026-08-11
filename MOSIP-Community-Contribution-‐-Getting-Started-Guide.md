@@ -56,6 +56,7 @@ Fork repo → implement changes → submit PR using the provided [PR Template](h
 
 8️⃣ **Collaborate & Refine**  
 Respond to reviewer feedback, iterate, and ensure alignment with the [Checklists for Community Contributors](https://github.com/mosip/mosip/wiki/Checklists-for-Community-Contributors).
+> [MOSIP Release Process](https://github.com/mosip/mosip/wiki/MOSIP-Release-Process): Understand how approved changes move through release preparation, testing, stakeholder review, and final release.
 > [Go/No-Go Release Checklist](https://github.com/mosip/mosip/wiki/Go-No%E2%80%90Go:-Release-Checklist): Use this checklist to verify that all required criteria are met before a release.
 
 9️⃣ **Celebrate 🎉**  
