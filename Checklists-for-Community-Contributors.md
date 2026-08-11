@@ -1,8 +1,7 @@
 **Objective**
 
-The objective of this Handover Checklist is to ensure a smooth and complete transition of deliverables by validating code quality, documentation, automation, and testing readiness. It serves as a standardized guide for contributors and mentors to confirm that all development, testing, and documentation activities are completed, reviewed, and handed over effectively before sprint closure. This checklist promotes consistency, accountability, and quality across all feature and story deliveries.
-The Sprint Handover Checklist ensures readiness of all sprint deliverables for closure, while the Feature/Story Handover Checklist focuses on verifying the completeness and quality of individual features or stories.
+The objective of these handover and release checklists is to ensure that contributions, features, stories, and sprint deliverables are complete, reviewed, and ready to progress through the development and release lifecycle. They provide a standardized way for contributors, mentors, and stakeholders to validate development, testing, documentation, quality, and release readiness at the appropriate stage. The Feature/Story Handover Checklist focuses on the completeness and quality of individual features or stories, the Sprint Handover Checklist ensures all sprint deliverables are ready for closure and review, and the Go/No-Go Release Checklist validates that all required criteria are met before a release is approved. Together, these checklists promote consistency, accountability, and quality across the contribution and delivery process.
 
-- [Feature/Story Handover Checklist](https://github.com/mosip/mosip/wiki/Feature%5CStory-Handover-Checklist)
-- [Sprint Handover Checklist](https://github.com/mosip/mosip/wiki/Sprint-Handover-Checklist)
+- [Feature/Story Handover Checklist](https://github.com/mosip/mosip/wiki/Feature%5CStory-Handover-Checklist): Use this checklist to ensure your feature or story is complete and ready for handover.
+- [Sprint Handover Checklist](https://github.com/mosip/mosip/wiki/Sprint-Handover-Checklist): Follow the checklist to ensure your contribution is ready for sprint handover and review.
 - [Go/No-Go Release Checklist](https://github.com/mosip/mosip/wiki/Go-No%E2%80%90Go:-Release-Checklist): Use this checklist to verify that all required criteria are met before a release.
