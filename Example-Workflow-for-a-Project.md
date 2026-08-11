@@ -1,5 +1,3 @@
-# Full Example
-
 Here's an example workflow for contributing to a MOSIP project repository hosted on GitHub, using the `id-repository` project currently on version `1.2.x`.
 
 In this example, your GitHub username is `sasi` and you're submitting a basic bug fix.
