@@ -48,12 +48,15 @@ Familiarize yourself with our[ Code Contribution Guide](https://github.com/mosip
 
 6️⃣ **Branch & Build**  
 Follow MOSIP's [Branching Strategy](https://github.com/mosip/mosip/wiki/Branching-Strategy) and get your development workflow right. For a sample workflow, [click here](https://github.com/mosip/mosip/wiki/Workflow-for-a-Project).
+> 📋 [*Feature / Story Handover Checklist*](https://github.com/mosip/mosip/wiki/Feature-or-Story-Handover-Checklist): Use this checklist to ensure your feature or story is complete and ready for handover.
 
 7️⃣ **Submit Your PR**  
 Fork repo → implement changes → submit PR using the provided [PR Template](https://github.com/mosip/mosip/wiki/PR-Template).
+> 📋 [*Sprint Handover Checklist*](https://github.com/mosip/mosip/wiki/Sprint-Handover-Checklist): Follow the checklist to ensure your contribution is ready for sprint handover and review.
 
 8️⃣ **Collaborate & Refine**  
 Respond to reviewer feedback, iterate, and ensure alignment with the [Checklists for Community Contributors](https://github.com/mosip/mosip/wiki/Checklists-for-Community-Contributors).
+> 🚦 [*Go/No-Go Release Checklist*](https://github.com/mosip/mosip/wiki/Go-No%E2%80%90Go:-Release-Checklist): Use this checklist to verify that all required criteria are met before a release.
 
 9️⃣ **Celebrate 🎉**  
 Once approved & merged — You are officially a MOSIP contributor! Track your credits and performance with other contributors on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Contributor's-Leaderboard).
