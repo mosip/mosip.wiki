@@ -88,6 +88,7 @@ Every bug fix or new feature must include tests:
 - We encourage **test-first development** — it improves design and catches bugs early.  
 
 ---
+
 For a sample workflow, [click here](https://github.com/mosip/mosip/wiki/Example-Workflow-for-a-Project).
 
 ---
