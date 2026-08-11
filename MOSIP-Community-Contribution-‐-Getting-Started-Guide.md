@@ -44,7 +44,7 @@ Choose what excites you — coding, design, documentation, testing, or community
 Select a feature you would like to contribute to, either from our [Projects' Board on GitHub](https://github.com/orgs/mosip/projects?query=is%3Aopen), OR any existing feature list from our [Roadmap](https://docs.mosip.io/1.2.0/roadmap-and-releases/roadmap) or feel free to suggest a new one via GitHub [Issues](https://github.com/orgs/mosip/projects/8).
 
 5️⃣ **Review Contribution Guidelines**  
-Familiarize yourself with our[ Code Contribution Guide](https://github.com/mosip/mosip/wiki/Code-Contribution-Guide) to understand our standards and expectations.
+Familiarize yourself with our[ Code Contribution Guide](https://github.com/mosip/mosip/wiki/Code-Contribution-Guidelines) to understand our standards and expectations.
 
 6️⃣ **Branch & Build**  
 Follow MOSIP's [Branching Strategy](https://github.com/mosip/mosip/wiki/Branching-Strategy) and get your development workflow right.
