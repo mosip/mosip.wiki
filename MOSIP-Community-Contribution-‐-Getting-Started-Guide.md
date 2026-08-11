@@ -47,7 +47,7 @@ Select a feature you would like to contribute to, either from our [Projects' Boa
 Familiarize yourself with our[ Code Contribution Guide](https://github.com/mosip/mosip/wiki/Code-Contribution-Guidelines) to understand our standards and expectations.
 
 6️⃣ **Branch & Build**  
-Follow MOSIP's [Branching Strategy](https://github.com/mosip/mosip/wiki/Branching-Strategy) and get your development workflow right.
+Follow MOSIP's [Branching Strategy](https://github.com/mosip/mosip/wiki/Branching-Strategy) and get your development workflow right. For a sample workflow, [click here](https://github.com/mosip/mosip/wiki/Workflow-for-a-Project).
 
 7️⃣ **Submit Your PR**  
 Fork repo → implement changes → submit PR using the provided [PR Template](https://github.com/mosip/mosip/wiki/PR-Template).
