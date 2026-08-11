@@ -51,12 +51,13 @@ Follow MOSIP's [Branching Strategy](https://github.com/mosip/mosip/wiki/Branchin
 > [Feature / Story Handover Checklist](https://github.com/mosip/mosip/wiki/Feature-or-Story-Handover-Checklist): Use this checklist to ensure your feature or story is complete and ready for handover.
 
 7️⃣ **Submit Your PR**  
-Fork repo → implement changes → submit PR using the provided [PR Template](https://github.com/mosip/mosip/wiki/PR-Template).
+Fork repo → Implement changes → Submit PR using the provided [PR Template](https://github.com/mosip/mosip/wiki/PR-Template).
 > [Sprint Handover Checklist](https://github.com/mosip/mosip/wiki/Sprint-Handover-Checklist): Follow the checklist to ensure your contribution is ready for sprint handover and review.
 
 8️⃣ **Collaborate & Refine**  
 Respond to reviewer feedback, iterate, and ensure alignment with the [Checklists for Community Contributors](https://github.com/mosip/mosip/wiki/Checklists-for-Community-Contributors).
 > [MOSIP Release Process](https://github.com/mosip/mosip/wiki/MOSIP-Release-Process): Understand how approved changes move through release preparation, testing, stakeholder review, and final release.
+
 > [Go/No-Go Release Checklist](https://github.com/mosip/mosip/wiki/Go-No%E2%80%90Go:-Release-Checklist): Use this checklist to verify that all required criteria are met before a release.
 
 9️⃣ **Celebrate 🎉**  
