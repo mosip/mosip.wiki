@@ -56,7 +56,9 @@ Please note:
 - Always **fork** the MOSIP repository before making changes.  
 - Always **create a new branch** for each feature or fix — even small ones.  
 - Keep changes focused: **One branch / pull request per feature or fix.** Don’t bundle unrelated work together.  
-- If your pull request sits idle for a while, **rebase or merge** with the latest `master` or `develop` to stay up to date.  
+- If your pull request sits idle for a while, **rebase or merge** with the latest `master` or `develop` to stay up to date. 
+
+For a sample workflow, [click here](https://github.com/mosip/mosip/wiki/Workflow-for-a-Project). 
 
 ---
 
@@ -86,10 +88,6 @@ Every bug fix or new feature must include tests:
 - **Features:** Include functional and edge-case tests.  
 - Maintain or improve existing **Sonar code coverage** (target: ≥80%).  
 - We encourage **test-first development** — it improves design and catches bugs early.  
-
----
-
-For a sample workflow, [click here](https://github.com/mosip/mosip/wiki/Example-Workflow-for-a-Project).
 
 ---
 
