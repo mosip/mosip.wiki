@@ -1,16 +1,16 @@
-# Build With **MOSIP**
+# Build With MOSIP
 
 ## Let’s Build an Open and Inclusive Digital Identity Ecosystem Together!
 
-**MOSIP** powers sovereign digital identity for billions of people across 30+ countries, helping governments deliver secure, privacy-first ID systems to their citizens. It is free, open-source, and built entirely by a global community and that community includes you!
+MOSIP powers sovereign digital identity for billions of people across 30+ countries, helping governments deliver secure, privacy-first ID systems to their citizens. It is free, open-source, and built entirely by a global community and that community includes you!
 
 Whether you write code, craft documentation, design interfaces, run tests, or simply care about the future of digital identity, there is a meaningful role for you here.
 
 → [Jump to Getting Started](https://github.com/mosip/mosip/wiki/MOSIP-Community-Contribution-%E2%80%90-Getting-Started-Guide) | → [Not sure where to begin?](https://mosip.atlassian.net/wiki/spaces/Community/pages/2616328259/Wiki+Content+Update+-+MOSIP#block-b7580322d0cd)
 
-## Why Contribute to **MOSIP**?
+## Why Contribute to MOSIP?
 
-Contributing to **MOSIP** means joining a global movement that builds inclusive, secure digital identity systems and your work can have real impact across public services, governance, and access to rights.
+Contributing to MOSIP means joining a global movement that builds inclusive, secure digital identity systems and your work can have real impact across public services, governance, and access to rights.
 
 * 434+ contributors from 259,924+ PRs have shaped MOSIP
 
@@ -30,7 +30,7 @@ Contributions are publicly tracked, recognized, and rewarded.
 
 ## Start Contributing
 
-**Are you a Developer?** - Head here to get started: [GitHub Issues](https://github.com/issues?q=(org%3Ainji%20OR%20org%3Amosip)%20label%3Acc)
+**Are you a Developer?** - Head here to get started: [GitHub Issues](https://github.com/orgs/mosip/projects/23/views/1)
 
 **Are you an Architect?** - Head here to get started - <insert link here>
 
@@ -44,7 +44,7 @@ Contributions are publicly tracked, recognized, and rewarded.
 
 Head to our [Getting Started Guide](https://github.com/mosip/mosip/wiki/MOSIP-Community-Contribution-%E2%80%90-Getting-Started-Guide) and jump right into your first issue!
 
-We’ve made contributing to **MOSIP** smooth & beginner-friendly. Follow these steps to begin:
+We’ve made contributing to MOSIP smooth & beginner-friendly. Follow these steps to begin:
 
 1️⃣ **Open to All**
 
@@ -75,11 +75,11 @@ Follow the sub-steps below for either way you want to contribute:
 
 6.1 - **Hand Written Contribution**: Refer to a sample flow [here](https://github.com/mosip/mosip/wiki/Workflow-for-a-Project) to understand the process.
 
-6.2 - **AI Assisted Contribution**: Refer to sample flow from the step 6.1 above which applies to AI Assisted Development as well, while, also follow important points about ‘What and What Not’ does **MOSIP** expect from you to know before you take help of AI Models.
+6.2 - **AI Assisted Contribution**: Refer to sample flow from the step 6.1 above which applies to AI Assisted Development as well, while, also follow important points about ‘What and What Not’ does MOSIP expect from you to know before you take help of AI Models.
 
 **Agent Instruction**: Refer to the agent.md file at the root of the cloned repo which has instructions defined for agent as well as human about the project.
 
-**Coming Soon**! In sometime from now you will also find the ‘**Ready To Use**’ Custom Agents, Skills and Prompts among others under .github directory, Team at **MOSIP** is already formulating and working on these.
+**Coming Soon**! In sometime from now you will also find the ‘**Ready To Use**’ Custom Agents, Skills and Prompts among others under .github directory, Team at MOSIP is already formulating and working on these.
 
 7️⃣ **Submit Your PR**
 
@@ -93,7 +93,7 @@ Respond to reviewer feedback, iterate, and ensure alignment with the [Checklists
 
 9️⃣ Celebrate 🎉 
 
-Once approved & merged — You are officially a **MOSIP** contributor! Track your credits and performance with other contributors on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Contributor's-Leaderboard).
+Once approved & merged — You are officially a MOSIP contributor! Track your credits and performance with other contributors on MOSIP's [Contributor's Leaderboard](https://github.com/mosip/mosip/wiki/Contributor's-Leaderboard).
 
 ## Don’t Know Where To Start? Reach Out To Us!
 
@@ -118,7 +118,7 @@ Fill out the form [here](https://docs.google.com/forms/d/145ly-E1cu-UGJd44PFDURM
 
 ## 🌱 Contributor Journey — Grow with MOSIP
 
-Contributing to **MOSIP** is a career-building path, not just a one-time PR. Here is what you unlock as you grow:
+Contributing to MOSIP is a career-building path, not just a one-time PR. Here is what you unlock as you grow:
 
 | Level | Requirement | Who You Become | What You Get |
 |---|---|---|---|
@@ -161,6 +161,6 @@ We foster an inclusive, respectful, and collaborative environment. Please follow
 
 ### 🔖 Licensing & IP
 
-MOSIP contributions are covered by the project’s [open-source license](https://github.com/mosip/commons/blob/master/LICENSE). You keep your intellectual property rights, while granting **MOSIP** the right to use your work under the project’s terms. Click [here](https://github.com/mosip/mosip/wiki/MOSIP-Open-Source-License-Compliance-Guide) to check the license details.
+MOSIP contributions are covered by the project’s [open-source license](https://github.com/mosip/commons/blob/master/LICENSE). You keep your intellectual property rights, while granting MOSIP the right to use your work under the project’s terms. Click [here](https://github.com/mosip/mosip/wiki/MOSIP-Open-Source-License-Compliance-Guide) to check the license details.
 
 _We can’t wait to see your first contribution._
