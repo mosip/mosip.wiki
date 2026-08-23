@@ -27,8 +27,7 @@ Mention one or more of the following options as applicable:
 Provide a concise summary of the code or configuration changes introduced in this PR.
 
 ## Developer Certificate of Origin (DCO) Signoff
- **Every commit** in a pull request must include a `Signed-off-by:` line with a name and email address that matches the commit author.
-- This is **enforced automatically** as a required GitHub check. Pull requests with unsigned commits will be blocked from merging until every commit in the PR is signed off. This applies to all contributions — code, configuration, scripts, and documentation — regardless of whether the change is large or small, and regardless of whether an AI coding tool assisted in producing it. 
+ **Every commit** in a pull request must include a `Signed-off-by:` line with a name and email address that matches the commit author. This is **enforced automatically** as a required GitHub check. Pull requests with unsigned commits will be blocked from merging until every commit in the PR is signed off. This applies to all contributions — code, configuration, scripts, and documentation — regardless of whether the change is large or small, and regardless of whether an AI coding tool assisted in producing it. 
 
 ## Testing Details
 Describe how this change was tested. Include:
