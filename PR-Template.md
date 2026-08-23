@@ -53,6 +53,9 @@ Bug Fix
 - Added configuration parameters for retry count and delay.  
 - Updated corresponding unit tests to cover new logic.  
 
+### Developer Certificate of Origin (DCO) Signoff
+- Signed-off-by: Your Name <your.email@example.com>
+
 ### Testing Details
 - Verified retries with simulated network failures.  
 - All existing test cases passed successfully in CI.  
