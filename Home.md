@@ -163,4 +163,8 @@ We foster an inclusive, respectful, and collaborative environment. Please follow
 
 MOSIP contributions are covered by the project’s [open-source license](https://github.com/mosip/commons/blob/master/LICENSE). You keep your intellectual property rights, while granting MOSIP the right to use your work under the project’s terms. Click [here](https://github.com/mosip/mosip/wiki/MOSIP-Open-Source-License-Compliance-Guide) to check the license details.
 
+### Developer Certificate of Origin (DCO) Signoff
+
+MOSIP requires every contributor to certify their contributions under the **Developer Certificate of Origin (DCO)**. **Every commit** in a pull request must include a `Signed-off-by:` line with a name and email address that matches the commit author.
+
 _We can’t wait to see your first contribution._
