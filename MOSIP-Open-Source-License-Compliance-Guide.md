@@ -164,8 +164,7 @@ MOSIP enforces several governance mechanisms across all GitHub repositories.
 
 Maintained at:
 
-* Google Sheet (external contributors)
-
+* GitHub 
 * MOSIP Docs → *Contributions* page
 
 These logs track contributions from both individuals and organizations.
