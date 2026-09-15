@@ -4,7 +4,7 @@ Below is a list of **MOSIP sub-modules**, each with a dedicated **Starter Kit** 
 
 The Starter Kits cover essential information such as **product documentation, architecture, APIs, source code, developer guides, demos, setup instructions, releases, and contribution resources**.
 
-Select a module below to explore its Starter Kit and get familiar with its **purpose, functionality, architecture, and contribution opportunities**.
+Select a module below to explore its Starter Kit and get familiar with it:
 
 | MOSIP Sub-Module            | Starter Kit |
 | --------------------------- | ----------- |
