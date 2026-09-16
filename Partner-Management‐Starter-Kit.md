@@ -1,4 +1,4 @@
-# Before You Start Coding
+### Before You Start Coding
 
 Curious about the module you are planning to contribute to? Start here!
 
@@ -8,55 +8,39 @@ Once you have the basics, use the references below to explore its functionality,
 
 ---
 
-## 1. About the Module
+### 1. About the Module
 
-### What is it?
+The Partner Management System (PMS) is the module in MOSIP that onboards, manages, and governs the lifecycle of external and internal partners who integrate with the platform, handling registration, policy mapping, certificate management, and access configuration for each partner type.
 
-**Resident Portal and Services** provide a digital interface through which residents can access and manage services related to their MOSIP identity.
+**What is it?**
 
-It enables residents to:
+PMS is a web-based application and set of backend services that lets partner organizations register with a MOSIP deployment and lets Partner Admins configure, approve, and manage what those partners are allowed to do — such as which policies, credential types, or biometric extractors they are mapped to.
 
-- View or update eligible identity information
-- Request identity-related services
-- Track requests
-- Access digital identity services through a secure online experience
+**Why does it exist?**
 
-### Why does it exist?
+MOSIP deployments rely on an ecosystem of external partners (Auth Partners, Credential Partners, Online Verification Partners, Manual Adjudication Partners, etc.) who need controlled, auditable access to identity services. PMS exists to standardize and secure that onboarding — enforcing policy-based access, certificate validation, and approval workflows — instead of ad-hoc or manual partner setup, which would be error-prone and hard to govern at scale.
 
-It provides residents with a convenient, self-service way to interact with the identity system without always having to visit a registration or government centre.
+**Who uses it?**
 
-It helps make identity lifecycle services:
-
-- More accessible
-- More transparent
-- More convenient
-- More resident-centric
-
-### Who uses it?
-
-- **Residents** – Access and manage their identity-related services and requests.
-- **Government agencies / Service Providers** – Enable residents to access relevant identity services through the portal.
-- **Administrators** – Configure and manage resident services, policies, and portal-related operations.
-- **MOSIP components** – Support identity verification, lifecycle management, document generation, notifications, and other services requested through the portal.
+- **Partner Admins** — Approve/reject policy requests, configure biometric extractors, manage certificates, and deactivate partners.
+- **Partners** (Auth, Credential, Online Verification, Manual Adjudication, etc.) — Self-register, request policies, upload certificates, and map credential types/extractors.
+- **Other MOSIP modules** (IDA, DataShare, Key Manager, eSignet, etc.) — Consume partner-policy mappings and certificates managed by PMS to validate requests at runtime.
+- **Adopting country governments and their local implementation teams** — MOSIP has had 31 country engagements to date across Asia Pacific, Africa, and Latin America/the Caribbean, including live deployments in the Philippines, Ethiopia (Fayda ID), and Zambia, where PMS underpins partner onboarding for national ID and G2P programs.
+- **System Integrators (SIs)** implementing MOSIP for these countries — Notable names from the MOSIP Marketplace include Tata Consultancy Services, Infosys, LTIMindtree, Deloitte, EY, Thales, In Groupe, Protean eGOV Technologies, Zetes, Veridos GmbH, and RailTel, among others.
 
 ---
 
-## 2. Important Documentation & Reference Links
+### 2. Important Documentation & Reference Links
 
-| Resource | Purpose | Reference Link |
-|---|---|---|
-| **Product Documentation** | Understand functionality | [Overview \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/id-lifecycle-management/identity-management/resident-services/overview) |
-| **Features** | Learn more about the features | [Features \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/id-lifecycle-management/identity-management/resident-services/overview/features) |
-| **End User Guide** | Demonstration of the module/product | [End User Guide \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/id-lifecycle-management/identity-management/resident-services/test/resident-portal-user-guide) |
-| **Architecture** | Understand the design | [Functional Overview \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/id-lifecycle-management/identity-management/resident-services/test/functional-overview) |
-| **API Documentation** | Understand interfaces | [Resident Services API Documentation](https://mosip.github.io/documentation/1.2.0/resident-services.html) |
-| **Module README** | Technical overview | [GitHub - mosip/resident-services](https://github.com/mosip/resident-services#mosip-resident-services) |
-| **Resident UI README** | Technical overview of the UI | [GitHub - mosip/resident-ui](https://github.com/mosip/resident-ui/tree/master/resident-ui#residentui) |
-| **Design Documents** | Understand specific features | N/A |
-| **Local Deployment Guide / Developer Guide** | Deploy the module locally and set up, test, and work on it in a local environment | [Deploy \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/id-lifecycle-management/identity-management/resident-services/deploy) |
-| **Try It Out** | Experience the product/module in a sandbox or collaboration environment | [Resident UI](https://resident.collab.mosip.net/) |
-| **Releases** | Understand the changes and features introduced in each release | [Releases \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/roadmap-and-releases/releases) |
-| **Release Versioning** | Understand the release versioning approach followed by MOSIP after the v1.2.0 release | [Versioning Policy \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/roadmap-and-releases/releases/versioning-policy) |
-| **Roadmap** | Understand upcoming features and identify potential contribution opportunities | [Roadmap \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/roadmap-and-releases/roadmap) |
-| **Community** | Understand the MOSIP community and contribution guidelines | [Community \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/community) |
-| **FAQ / Troubleshooting** | Ask questions, clarify doubts, and find solutions to common issues. You can also check for similar issues or previously discussed problems. | [All Things MOSIP](https://community.mosip.io/) |
+| Resource | Purpose |
+| --- | --- |
+| [Product Documentation](https://docs.mosip.io/1.2.0/id-lifecycle-management/support-systems/partner-management-services) | Understand functionality |
+| [Technology Stack](https://docs.mosip.io/1.2.0/id-lifecycle-management/support-systems/partner-management-services/develop/technology-stack) | Languages, frameworks, and versions in use |
+| [Architecture](https://docs.mosip.io/1.2.0/id-lifecycle-management/support-systems/partner-management-services/develop/architecture) | Understand design |
+| [API Documentation](https://mosip.stoplight.io/docs/partner-management-portal-revamp/9gocrsuokwriu-policy-manager-services-api-documentation) | Understand interfaces |
+| [Postman Collection](https://github.com/mosip/mosip-onboarding/blob/master/onboarding.postman_collection.json) | Try the APIs locally |
+| [Releases](https://docs.mosip.io/1.2.0/roadmap-and-releases/releases) | Version history and test reports |
+| [Module README](https://github.com/mosip/partner-management-services/blob/v1.3.0-beta.5/README.md) | Technical overview |
+| [Design Documents](https://github.com/mosip/partner-management-services/tree/v1.3.0-beta.5/docs) | Understand specific features |
+| [Try it Yourself](https://pmp.collab.mosip.net/#/pmp/home) | Hands-on with a live deployment, no setup |
+| [End User Guides](https://docs.mosip.io/1.2.0/id-lifecycle-management/support-systems/partner-management-services/functional-overview) | Explore the user journeys |
