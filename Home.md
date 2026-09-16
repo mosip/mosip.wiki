@@ -135,8 +135,6 @@ Contributing to MOSIP is a career-building path, not just a one-time PR. Here is
 
 * [GitHub](https://github.com/orgs/mosip/projects?query=is%3Aopen) - Follow issues and repos, comment to express interest and contribute
 
-* Engage further through our other [Community Initiatives](https://docs.mosip.io/initiatives) - Hackathons, Create, Decode, open sprints & working groups. To know more, click [here](https://mosip.atlassian.net/wiki/spaces/Community/pages/2616328259/Wiki+Content+Update+-+MOSIP#block-e665c97d8713).
-
 * **Feedback** — Your inputs matter!
 
   - **MOSIP** — [Share your suggestions](https://docs.google.com/forms/d/e/1FAIpQLScPTRCr9tZH82xb197MgIAvSurdATOTA0TLFOoVt6mIjhz7cg/viewform)
