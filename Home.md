@@ -6,7 +6,7 @@ MOSIP powers sovereign digital identity for billions of people across 30+ countr
 
 Whether you write code, craft documentation, design interfaces, run tests, or simply care about the future of digital identity, there is a meaningful role for you here.
 
-→ [Jump to Getting Started](https://github.com/mosip/mosip/wiki/MOSIP-Community-Contribution-%E2%80%90-Getting-Started-Guide) | → [Not sure where to begin?](https://mosip.atlassian.net/wiki/spaces/Community/pages/2616328259/Wiki+Content+Update+-+MOSIP#block-b7580322d0cd)
+→ [Jump to Getting Started](https://github.com/mosip/mosip/wiki/MOSIP-Community-Contribution-%E2%80%90-Getting-Started-Guide) | → [Not sure where to begin?](https://github.com/mosip/mosip/wiki#dont-know-where-to-start-reach-out-to-us)
 
 ## Why Contribute to MOSIP?
 
