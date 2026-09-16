@@ -75,7 +75,7 @@ Follow the sub-steps below for either way you want to contribute:
 
 6.1 - **Standard Contribution**: Refer to a sample flow [here](https://github.com/mosip/mosip/wiki/Workflow-for-a-Project) to understand the process.
 
-6.2 - **AI Assisted Contribution**: Refer to sample flow from the step 6.1 above which applies to AI Assisted Development as well, while, also follow important points about ‘What and What Not’ does MOSIP expect from you to know before you take help of AI Models.
+6.2 - **AI Assisted Contribution**: Refer to sample flow from the step 6.1 above which applies to AI Assisted Development as well, while, also follow important points below about ‘What and What Not’ does MOSIP expect from you:
 
 **Agent Instruction**: Refer to the agent.md file at the root of the cloned repo which has instructions defined for agent as well as human about the project.
 
