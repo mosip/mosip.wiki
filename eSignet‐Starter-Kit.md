@@ -1,4 +1,4 @@
-# Before You Start Coding
+### Before You Start Coding
 
 Curious about the module you are planning to contribute to? Start here!
 
@@ -8,74 +8,67 @@ Once you have the basics, use the references below to explore its functionality,
 
 ---
 
-## 1. About the Module
+### 1. About the Module
 
-### What is it?
+eSignet is MOSIP's open-source, OIDC/OAuth2-compliant authentication module that lets residents log into relying-party applications (banking portals, e-government services, health/education platforms, etc.) using their national ID, without those applications ever handling raw ID credentials or biometric data themselves.
 
-**eSignet** is MOSIP's open-source, OIDC/OAuth2-compliant authentication module that lets residents log into relying-party applications — such as banking portals, e-government services, and health or education platforms — using their national ID, without those applications ever handling raw ID credentials or biometric data themselves.
+#### What is it?
 
-It is a standards-based **OpenID Connect/OAuth2 authentication and consent-management layer**, with FAPI-aligned security profiles, that sits between a country's ID repository (such as a MOSIP ID system) and relying-party applications that need to verify a resident's identity.
+A standards-based (OpenID Connect/OAuth2, with FAPI-aligned security profiles) authentication and consent-management layer that sits between a country's ID repository (e.g., a MOSIP ID system) and any relying-party application wanting to verify a resident's identity.
 
-eSignet supports:
+It supports multiple authentication factors, including:
 
-- Multiple authentication factors, including:
-  - OTP
-  - Biometrics
-  - Wallet-based QR / OpenID4VP login
-  - Optional face recognition
-  - Knowledge-Based Authentication (KBA)
-- Standard OIDC tokens, including ID tokens and access tokens
-- Consent-based identity claims
-- Per-relying-party consent history
+- OTP
+- Biometrics
+- Wallet-based QR/OpenID4VP login with optional face recognition
+- KBA
 
-eSignet remains **stateless and thin by design**. It does not store resident data itself and only maintains per-relying-party consent history.
+eSignet issues standard OIDC tokens (ID token, access token) and consented claims, and remains stateless and thin by design. It doesn't store resident data itself, only per-relying-party consent history.
 
-### Why does it exist?
+#### Why does it exist?
 
-Countries building a national ID system through MOSIP need a secure, standards-compliant way for external applications to authenticate residents against that ID system.
+Countries building a national ID system (via MOSIP) need a secure, standards-compliant way for external applications to authenticate residents against that ID system, without:
 
-Without a common authentication layer:
+- Every application building its own bespoke, insecure integration to the ID repository
+- Residents having to share raw biometrics or ID numbers directly with each service
+- Residents having to remember separate credentials for each service
 
-- Every application would need to build its own integration with the ID repository.
-- Applications could end up handling raw biometrics or ID numbers.
-- Residents would have to share sensitive identity information directly with individual services.
-- Residents might need to maintain separate credentials for different services.
-- Integrations could become inconsistent, insecure, and difficult to govern.
+eSignet solves the **"prove who I am, once, safely, to any authorized service"** problem, following established OIDC patterns already trusted across the industry rather than inventing a proprietary protocol.
 
-eSignet solves the **"prove who I am, once, safely, to any authorized service"** problem.
+#### Who uses it?
 
-It follows established OIDC and OAuth2 patterns that are already widely used across the industry, rather than introducing a proprietary authentication protocol.
+1. **Governments / Countries**  
+   Adopt eSignet as the authentication layer for their national digital ID program, plugging it in front of whatever ID repository (typically a MOSIP ID system) they already run, to give residents a standards-based way to log into public and private services.
 
-### Who uses it?
+2. **Residents**  
+   Authenticate through eSignet's login and consent screens to access any relying-party service, and control which identity claims get shared with which service through per-service consent.
 
-1. **Governments / Countries** – Adopt eSignet as the authentication layer for their national digital ID program, connecting it to the ID repository (typically a MOSIP ID system) and enabling residents to log into public and private services through a standards-based authentication experience.
+3. **System Integrators (SIs) / Implementation Partners**  
+   Deploy, configure, and integrate eSignet into a country's broader digital ID stack — connecting it to the ID repository, onboarding relying parties, and customizing authentication factors for that country's needs.
 
-2. **Residents** – Authenticate through eSignet's login and consent screens to access relying-party services and control which identity claims are shared with each service through per-service consent.
+4. **Relying Parties**  
+   Public or private organizations such as banks, government portals, telecom providers, health and education services, or any other service can integrate as OIDC clients to authenticate residents and receive verified identity tokens and consented claims, without needing to build or maintain their own identity-verification infrastructure.
 
-3. **System Integrators (SIs) / Implementation Partners** – Deploy, configure, and integrate eSignet into a country's broader digital ID stack by connecting it to the ID repository, onboarding relying parties, and configuring authentication factors based on the country's requirements.
-
-4. **Relying Parties** – Public or private organizations such as banks, government portals, telecom providers, healthcare providers, educational institutions, and other services can integrate with eSignet as OIDC clients to authenticate residents and receive verified identity tokens and consented claims without building or maintaining their own identity-verification infrastructure.
-
-Essentially, **any government, system integrator, or service provider looking for a fast, standards-based (OIDC/OAuth2), interoperable identity authentication solution can adopt eSignet instead of building a proprietary authentication layer from scratch.**
+Essentially, anyone — a government, an SI, or an individual service provider — looking for a fast, standards-based (OIDC/OAuth2), interoperable identity authentication solution can adopt eSignet rather than building a proprietary authentication layer from scratch.
 
 ---
 
-## 2. Important Documentation & Reference Links
+### 2. Important Documentation & Reference Links
 
-| Resource | Purpose | Reference Link |
-|---|---|---|
-| **Product Documentation** | Understand functionality | [Product Documentation](https://docs.esignet.io/) |
-| **Demo Video** | Demonstration of the module/product | [Demo Video](https://www.youtube.com/watch?v=etd7bBx0XTM&t=265s) |
-| **Tech Deep Dive** | Walkthrough of the internals | [Tech Deep Dive](https://www.youtube.com/watch?v=ynSLlXDbTUM&t=1s) |
-| **Technology Stack** | Languages, frameworks, and versions in use | [Technology Stack](https://docs.esignet.io/readme/technology/technology-stack-j21) |
-| **Standards** | OIDC, OAuth 2.0, and FAPI | [Standards](https://docs.esignet.io/readme/standards) |
-| **Architecture** | Understand design | [Architecture](https://docs.esignet.io/esignet-authentication/develop/components) |
-| **API Documentation** | Understand interfaces | [API Documentation](https://github.com/mosip/esignet/blob/master/docs/esignet-openapi.yaml) |
-| **Postman Collection** | Try the APIs locally | [Postman Collection](https://github.com/mosip/esignet/tree/master/postman-collection) |
-| **Releases** | Version history and test reports | [Releases](https://docs.esignet.io/roadmap-and-releases/versions) |
-| **Module README** | Technical overview | [Module README](https://github.com/mosip/esignet/blob/master/README.md) |
-| **Design Documents** | Understand specific features | [Design Documents](https://github.com/mosip/esignet/tree/master/docs/design) |
-| **FAQ / Troubleshooting** | Common questions | [FAQ / Troubleshooting](https://docs.esignet.io/general/faq) |
-| **Local Setup** | Quick way to set up eSignet on your local machine | [Local Setup](https://github.com/mosip/esignet/tree/master/docker-compose) |
-| **Try It Yourself** | Hands-on with a live deployment, no setup required | [Try It Yourself](https://healthservices-mosipid.collab.mosip.net/) |
-| **End User Guides** | Explore how eSignet enables authentication for end users | [End User Guides](https://docs.esignet.io/esignet-authentication/test/end-user-guide) |
+| Resource | Purpose |
+|---|---|
+| [Product Documentation](https://docs.esignet.io/) | Understand functionality |
+| [Demo Video](https://www.youtube.com/watch?v=etd7bBx0XTM&t=265s) | Demonstration of module/product |
+| [Tech Deep Dive](https://www.youtube.com/watch?v=ynSLlXDbTUM&t=1s) | Walkthrough of the internals |
+| [Technology Stack](https://docs.esignet.io/readme/technology/technology-stack-j21) | Languages, frameworks and versions in use |
+| [Standards](https://docs.esignet.io/readme/standards) | OIDC, OAuth 2.0, FAPI |
+| [Architecture](https://docs.esignet.io/esignet-authentication/develop/components) | Understand design |
+| [API Documentation](https://github.com/mosip/esignet/blob/master/docs/esignet-openapi.yaml) | Understand interfaces |
+| [Postman Collection](https://github.com/mosip/esignet/tree/master/postman-collection) | Try the APIs locally |
+| [Releases](https://docs.esignet.io/roadmap-and-releases/versions) | Version history and test reports |
+| [Module README](https://github.com/mosip/esignet/blob/master/README.md) | Technical overview |
+| [Design Documents](https://github.com/mosip/esignet/tree/master/docs/design) | Understand specific features |
+| [FAQ / Troubleshooting](https://docs.esignet.io/general/faq) | Common questions |
+| [Local Setup](https://github.com/mosip/esignet/tree/master/docker-compose) | Quick way to set up eSignet on your local machine |
+| [Try it Yourself](https://healthservices-mosipid.collab.mosip.net/) | Hands-on with a live deployment, no setup |
+| [End User Guides](https://docs.esignet.io/esignet-authentication/test/end-user-guide) | Explore how eSignet enables authentication for end users |
