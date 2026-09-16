@@ -54,21 +54,3 @@ This:
 | **Roadmap** | Understand upcoming features and identify items for contribution | [Roadmap \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/roadmap-and-releases/roadmap) |
 | **Community** | Understand the MOSIP community space and contribution guidelines | [Community \| MOSIP Docs 1.2.0](https://docs.mosip.io/1.2.0/community) |
 | **FAQ / Troubleshooting** | Ask questions, clarify doubts, and find solutions to common issues | [All things MOSIP](https://community.mosip.io/) |
-
-### Local Deployment Guide
-
-To deploy the **Pre-Registration module locally**, enabling developers to **set up, test, and work on the module in their local environment**, refer to the [Developers Guide](https://docs.mosip.io/1.2.0/id-lifecycle-management/identity-issuance/pre-registration/develop/pre-registration-developer-setup).
-
-### Try It Out
-
-You can explore the Pre-Registration module in the MOSIP sandbox/collaborative environment:
-
-[PreRegistration](https://prereg.collab.mosip.net/pre-registration-ui/#/eng)
-
-### FAQ / Troubleshooting
-
-The MOSIP community is a place to **ask questions, clarify doubts, and find solutions to common issues**.
-
-You can also search for similar issues or previously discussed problems to help troubleshoot and resolve issues faster:
-
-[All things MOSIP](https://community.mosip.io/)
