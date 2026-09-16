@@ -1,6 +1,6 @@
 ## MOSIP Sub-Modules and Starter Kits
 
-Below is a list of **MOSIP sub-modules**, each with a dedicated **Starter Kit** that brings together the key resources needed to understand the module before contributing.
+Below is a list of **MOSIP sub-modules** and **eSignet**, each with a dedicated **Starter Kit** that brings together the key resources needed to understand the module before contributing.
 
 The Starter Kits cover essential information such as **product documentation, architecture, APIs, source code, developer guides, demos, setup instructions, releases, and contribution resources**.
 
@@ -18,3 +18,4 @@ Select a module below to explore its Starter Kit and get familiar with it:
 | Partner Management          | [Starter Kit](https://github.com/mosip/mosip/wiki/Partner-Management%E2%80%90Starter-Kit) |
 | Compliance Tool Kit         | [Starter Kit](https://github.com/mosip/mosip/wiki/Compliance-Tool-Kit%E2%80%90Starter-Kit) |
 | Admin                       | [Starter Kit](https://github.com/mosip/mosip/wiki/Admin%E2%80%90Starter-Kit) |
+| eSignet                     | [Starter Kit](https://github.com/mosip/mosip/wiki/eSignet%E2%80%90Starter-Kit) |
