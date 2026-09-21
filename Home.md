@@ -40,6 +40,20 @@ Contributions are publicly tracked, recognized, and rewarded.
 
 **Are you a document writer?** - Head here to get started - <insert link here>
 
+
+## Starter Kit to Get Started
+
+Curious about the module you’d like to contribute to? Start here!
+
+The Starter Kit gives you a quick overview of **what the module does, the problem it solves, and how it fits into the MOSIP ecosystem**.
+
+Once you have the basics, explore the resources to understand its functionality, see it in action, learn about its architecture and APIs, and dive deeper into specific features.
+
+**Explore the Starter Kits:**
+
+- [MOSIP Modules](https://github.com/mosip/mosip/wiki/Starter-Kits)
+- [eSignet](https://github.com/mosip/mosip/wiki/eSignet%E2%80%90Starter-Kit)
+
 ## Steps To Start Contributing
 
 Head to our [Getting Started Guide](https://github.com/mosip/mosip/wiki/MOSIP-Community-Contribution-%E2%80%90-Getting-Started-Guide) and jump right into your first issue!
