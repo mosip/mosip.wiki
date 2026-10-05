@@ -78,7 +78,8 @@ Select a feature you would like to contribute to, either from our [Projects' Boa
 
 5️⃣ **Review Contribution Guidelines**
 
-Familiarize yourself with our [Code Contribution Guide](https://github.com/mosip/mosip/wiki/Code-Contribution-Guidelines) to understand our standards and expectations.
+* Familiarize yourself with our [Code Contribution Guide](https://github.com/mosip/mosip/wiki/Code-Contribution-Guidelines) to understand our standards and expectations.
+* If you use AI coding assistants or other AI tools, also read our [AI Tools & Usage Guidelines](https://github.com/mosip/mosip/wiki/AI-Tools-&-Usage-Guidelines-for-MOSIP-Contributors) before submitting.
 
 6️⃣ **Branch & Build**
 Follow MOSIP's [Branching Strategy](https://github.com/mosip/mosip/wiki/Branching-Strategy) and get your development workflow right.
